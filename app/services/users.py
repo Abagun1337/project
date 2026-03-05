@@ -1,4 +1,3 @@
-
 from app.schemas.user import UserCreate, User
 from app.core.db import Users
 

@@ -55,11 +55,12 @@ karatu25 project
 │    │   ├── courses.py
 │    │   └── enrollments.py
 │    │
-├── tests/
+├── tests/---init.py
 │   └── v1/
 │   |   ├── test_users.py
 │   |   ├── test_courses.py
 |   |   |── test_enrollment.py
+        |--- init.py
 |
 ├── README.md
 ├── requirement.txt

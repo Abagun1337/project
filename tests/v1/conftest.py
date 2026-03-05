@@ -13,7 +13,7 @@ def setup_test_data():
         id=1,
         name="Abagun Omotoyosi",
         email="Abaguntoyosi002@icloud.com",
-        role=RoleEnum.student.value  # now "student", lowercase
+        role=RoleEnum.student.value
     )
 
     Users[2] = User(id=2, name="Ola", email="Ola@gmail.com",
